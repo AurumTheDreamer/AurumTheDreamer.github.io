@@ -1,0 +1,156 @@
+*{
+
+    margin: 0;
+    padding: 0;
+
+}
+.main{
+    width: 100%;
+    height: 109vh;
+    background: linear-gradient(to top, rgba(226, 136, 35, 0.5), rgba(0, 0, 0, 0.5)80%), url(../img/1.png.png);
+    background-position: center;
+    background-size: cover;
+}
+.navbar{
+    width: 1200px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 100px;
+    margin: auto;
+}
+.icon h2{
+    color: white;
+    font-size: 30px;
+    font-family: 'Poppins', sans-serif;
+    width: 200px;
+    float: left;
+    height: 80px;
+}
+.logo{
+    color: rgb(244, 126, 7);
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 35px;
+    padding-left: 20px;
+    float: left;
+    padding-top: 10px;
+}
+.menu{
+    width: 900px;
+    float: left;
+    height: 80px;
+}
+
+ul{
+float: left;
+justify-content: center;
+display: flex;
+align-items: center;
+
+}
+
+ul li{
+    list-style: none;
+    margin-left: 70px;
+    margin-top: 20px;
+    font-size: large;
+}
+
+ul li a{
+    text-decoration: none;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    transition: 0.4s ease;
+}
+
+ul li a:hover{
+    color: rgb(236, 141, 7);
+    border-bottom: 2px solid rgb(255, 255, 255);
+}
+
+.active{
+    color: rgb(243, 137, 8);
+    border-bottom: 2px solid rgb(255, 255, 255);
+}
+
+.data-table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 50px;
+}
+
+.data-table th{
+    padding: 15px;
+    text-align: left;
+    border: 1px solid #ddd;
+    background-color: rgba(234, 139, 88, 0.426);
+    color: white;
+    font-size: 14px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+.data-table td{
+    padding: 30px;
+    text-align: left;
+    border: 1px solid #ddd;
+    background-color: rgba(128, 128, 128, 0.6);
+    color: white;
+    font-size: 14px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.data-table td:first-child{
+    padding: 7.5px;
+}
+
+.data-table th:first-child{
+    padding: 7.5px;
+}
+
+.data-table td:nth-child(3){
+    padding: 3.5px;
+}
+
+.data-table th:nth-child(3){
+    padding: 3.5px;
+}
+
+.navigation{
+    margin-top: 30px;
+    text-align: center;
+    padding: 20px;
+}
+
+.navigation a{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: orangered;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.navigation a:hover{
+    background-color: rgb(216, 177, 0);
+    color: black;
+}
+
+.table-img{
+    width: 35px;
+    height: 50px;
+    object-fit: cover;
+    display: block;
+    border: 2px solid white;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.table-img:hover{
+    transform: scale(5);
+}
